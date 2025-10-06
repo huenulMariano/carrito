@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <meta charset="UTF-8">
+  <title>Carrito de Compras</title>
+    
+</head>
+<body>
+
+<div class="principal text-center">
+      <h1>CARRITO DE COMPRAS</h1>
+
+    <div class="container">
+        <h2 class="mt-2">Escaner Brother DS-740D Duplex Portátil</h2>
+        <img src="ds740d_front.webp" width="400px" height="300px" alt="">
+    </div>
+
+
+
+  <!-- Bloque del contador -->
+  <button class="btn btn-primary" id="botonRestar">−</button>
+  <span id="numeroActual" class="valor fw-bolder fs-5">1</span>
+  <button class="btn btn-primary " id="botonSumar">+</button>
+
+  <!-- Precio por unidad y Total -->
+  <div class="linea mt-2">Valor Unitario: <strong id="precioUnidad"></strong></div>
+  <div class="linea fw-bolder fs-5">Total a Pagar: <strong id="totalPesos"></strong></div>
+
+ 
+ 
+  
+</div>
+<script src="app.js"></script>
+</body>
+</html>
